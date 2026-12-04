@@ -1,5 +1,5 @@
 {
-    "version": "2.37.0",
+    "version": "2.38.0",
     "description": "Agent orchestration platform developed by Google.",
     "homepage": "https://antigravity.google/product/antigravity-2",
     "license": {
@@ -21,12 +21,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.37.0-6712985268387840/windows-x64/Antigravity-x64.exe#/dl.7z",
-            "hash": "0c39c2d75357323b744a3a1d3776c25155875bd591f81918d47f7d7f644ba849"
+            "url": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.38.0-4725664708952064/windows-x64/Antigravity-x64.exe#/dl.7z",
+            "hash": "4f083e3856f7f4741baa797a355bac443ba4207e9d4b87ec8fae424842098d5d"
         },
         "arm64": {
-            "url": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.37.0-6712985268387840/windows-arm/Antigravity-arm64.exe#/dl.7z",
-            "hash": "506b3185b26f133228ed9dff6711af73d118881682410ce41b73aa9fdf3e045f"
+            "url": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.38.0-4725664708952064/windows-arm/Antigravity-arm64.exe#/dl.7z",
+            "hash": "78f5abb8b141074c466bc36b3b99009c06e91323108c79ff651cae6238410aa9"
         }
     },
     "installer": {
